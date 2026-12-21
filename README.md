@@ -75,3 +75,9 @@ python3 work/wot-mod/allinone_prepare.py
 python3 work/wot-mod/build_allinone.py
 python3 work/wot-mod/publish_github.py
 ```
+
+## 후원
+
+If this modpack saved your day, you can buy VFORGE a coffee ☕
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X6W62CTCMD)
